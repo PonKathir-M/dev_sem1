@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Doctor Patient Management</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * { box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+      body {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        display: flex; justify-content: center; align-items: center;
+        height: 100vh; margin: 0; color: #fff;
+      }
+      .app {
+        width: 420px; background: rgba(255,255,255,0.1);
+        padding: 30px; border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2); text-align: center;
+      }
+      h1 { font-size: 1.5em; margin-bottom: 20px; }
+      input, select {
+        width: 100%; padding: 10px; margin: 6px 0;
+        border: none; border-radius: 6px;
+      }
+      button {
+        background: #00c6ff; border: none; color: white;
+        padding: 10px 20px; border-radius: 6px; font-weight: bold;
+        cursor: pointer; transition: 0.3s;
+      }
+      button:hover { background: #0072ff; }
+      .list {
+        margin-top: 20px; text-align: left;
+        background: rgba(0,0,0,0.2); padding: 10px;
+        border-radius: 10px; max-height: 200px; overflow-y: auto;
+      }
+      .item {
+        display: flex; justify-content: space-between; align-items: center;
+        background: rgba(255,255,255,0.1); padding: 8px;
+        margin: 4px 0; border-radius: 6px;
+      }
+      .remove-btn {
+        background: red; color: white; border: none;
+        border-radius: 5px; padding: 4px 10px; cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- React and Babel -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Main React code -->
+    <script type="text/babel" src="app.js"></script>
+  </body>
+</html>
